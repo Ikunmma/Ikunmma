@@ -1,3 +1,5 @@
+<h1 align="center"> <a href="https://sunguoqi.com/"> <img src="https://readme-typing-svg.herokuapp.com/?lines=console.log(%22Hello%2C%20World!%22);Ziekun祝您今天愉快!&center=true&size=27"> </a> </h1>
+
 # 👋 Hi, I'm Ziekun
 
 🎓 福州大学计科大三学生  
@@ -15,11 +17,14 @@
 🌐 **Blog：** https://hackun.top
 
 GitHub 则主要用于保存自己的代码、课程项目以及一些学习实践，希望能够持续记录自己的成长过程。
+<div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ikunmma" /> </div>
 
 
 ## 🛠️ 技能与实践
 
 ### 💻 专业技能
+
+<div align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ikunmma&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" /> </div>
 
 目前学习和掌握了一些计算机专业的基础知识：
 
@@ -28,7 +33,7 @@ GitHub 则主要用于保存自己的代码、课程项目以及一些学习实�
 
 大学期间通过课程实验、编程练习和个人学习积累了一些实践经验，也接触过 **CTF、Web 安全、Linux** 等内容。有一年半的网络安全学习经历和两个月的项目经历。
 
-最近也在学习 AI + 相关知识，对 VAE、Diffusion Model 等生成模型进行了一些学习和总结，希望以后能够进一步探索，并逐渐找到适合自己深入学习和研究的方向。
+最近也在学习 AI + 相关知识，希望以后能够进一步探索，并逐渐找到适合自己深入学习和研究的方向。
 
 
 ## 🎯 未来三年
@@ -44,3 +49,5 @@ GitHub 则主要用于保存自己的代码、课程项目以及一些学习实�
 **Keep learning, keep coding, keep exploring. 🚀**
 
 希望能够通过 GitHub 和 Blog 记录自己的学习过程，也期待几年之后回头看时，能够看到自己的成长!
+
+
