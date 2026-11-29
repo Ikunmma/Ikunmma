@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="220" viewBox="0 0 250 220" role="img" aria-label="一只头顶小芽的可爱小猫">
+<circle cx="125" cy="110" r="94" fill="#faf8ef"/>
+<g transform="translate(-880 9)">
+<ellipse cx="1005" cy="185" rx="91" ry="9" fill="#e9efdf"/>
+<g stroke="#7f9182" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M940 96L932 52L974 74Q1006 62 1039 74L1078 52L1070 100Q1090 130 1073 153Q1059 176 1004 177Q950 176 935 151Q921 125 940 96Z" fill="#fffef9"/>
+<path d="M944 76L943 62L960 76M1051 77L1066 62L1063 85" fill="#f1c5c4" stroke="none"/>
+<path d="M966 117Q973 109 980 117M1028 117Q1035 109 1042 117" fill="none"/>
+<path d="M998 127L1005 133L1012 127M1005 133Q997 143 992 135M1005 133Q1013 143 1018 135" fill="none" stroke-width="2.5"/>
+<path d="M951 133L936 129M950 141L933 143M1059 133L1074 129M1060 141L1077 143" fill="none" stroke-width="2"/>
+<ellipse cx="962" cy="132" rx="10" ry="5" fill="#f4cfcc" stroke="none"/><ellipse cx="1049" cy="132" rx="10" ry="5" fill="#f4cfcc" stroke="none"/>
+<path d="M1005 68V49M1005 53Q979 52 984 33Q1004 31 1005 53M1005 46Q1006 27 1024 29Q1027 44 1005 46" fill="#c9dfc6"/>
+</g>
+<g fill="#e3bc8d"><path d="M881 62L885 72L895 76L885 80L881 90L877 80L867 76L877 72Z"/><path d="M1121 120L1124 127L1131 130L1124 133L1121 140L1118 133L1111 130L1118 127Z"/></g>
+<circle cx="1121" cy="57" r="5" fill="#eac3c7"/><circle cx="892" cy="148" r="4" fill="#c5d8c3"/>
+
+</g>
+<g fill="none" stroke="#9cb3a0" stroke-width="2" stroke-linecap="round"><path d="M30 187Q41 173 35 158M34 172Q24 171 25 163Q35 161 34 172M36 178Q48 176 47 168Q36 167 36 178"/><path d="M220 177Q209 161 216 147M214 161Q225 159 224 152Q214 151 214 161"/></g>
+<text x="125" y="215" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="10" letter-spacing="2" fill="#819280">GROW A LITTLE EVERY DAY</text>
+</svg>

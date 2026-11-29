@@ -1,27 +1,26 @@
-<p align="center">
-  <img src="./assets/profile-header-light.svg" width="100%" alt="Hi, I'm Ziekun. Ziekun祝您学业有成!" />
-</p>
+<!-- Layout inspiration: lauragift21/lauragift21 and sciencepal/sciencepal, from awesome-github-profile-readme. Original biography retained. -->
 
-<p align="center">
-  🎓 福州大学计科大三学生<br />
-  💻 喜欢编程与探索新的计算机技术<br />
-  📝 通过个人博客记录自己的学习过程<br />
-  🌱 目前正在不断学习和提升中......
-</p>
+# Hi, I'm Ziekun 👋
 
-<p align="center">
-  <a href="https://hackun.top">🌷 个人博客</a> &nbsp; · &nbsp;
-  <a href="mailto:2157342938@qq.com">✉️ 联系我</a>
-</p>
+<img align="right" src="./assets/sprout-cat.svg" width="190" alt="头顶小芽的小猫：每天成长一点点" />
 
-<p align="center">
-  <a href="#user-content-about">自我介绍</a> &nbsp; / &nbsp;
-  <a href="#user-content-skills">专业技能</a> &nbsp; / &nbsp;
-  <a href="#user-content-future">未来规划</a>
-</p>
+*Ziekun祝您学业有成!*
+
+- 🎓 福州大学计科大三学生
+- 💻 喜欢编程与探索新的计算机技术
+- 📝 通过个人博客记录自己的学习过程
+- 🌱 目前正在不断学习和提升中......
+
+[🌷 个人博客](https://hackun.top) &nbsp; · &nbsp; [✉️ 联系我](mailto:2157342938@qq.com)
+
+[自我介绍](#user-content-about) &nbsp; / &nbsp; [专业技能](#user-content-skills) &nbsp; / &nbsp; [未来规划](#user-content-future)
+
+<br />
 
 <a id="about"></a>
-<h2><img src="./assets/section-about-light.svg" width="100%" alt="01 · 自我介绍 / ABOUT ME" /></h2>
+
+## 🌷 自我介绍
+
 
 泥嚎！我是福州大学计算机科学与技术专业的大三学生，对计算机技术有着浓厚的兴趣。平时喜欢学习和折腾一些新的技术，也会把学习过程中遇到的问题、知识总结以及实践经验记录下来。除了计算机之外，我还喜欢跑步、旅行，希望在学习之余去看看不同的地方，体验更多有趣的事情。
 我用 github + Stellar 搭建了自己的个人博客 **Hackun's Blog**，主要用来记录大学期间的学习笔记和技术实践：
@@ -31,10 +30,14 @@
 GitHub 则主要用于保存自己的代码、课程项目以及一些学习实践，希望能够持续记录自己的成长过程。
 
 <a id="skills"></a>
-<h2><img src="./assets/section-skills-light.svg" width="100%" alt="02 · 专业技能 / SKILLS &amp; PRACTICE" /></h2>
 
-<p align="center">
-  <code>C</code> &nbsp; <code>C++</code> &nbsp; <code>Python</code> &nbsp; <code>Linux</code> &nbsp; <code>Web Security</code> &nbsp; <code>AI &amp; Deep Learning</code>
+## 🧩 专业技能
+
+
+<p>
+  <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" height="34" alt="C++" title="C++" /> &nbsp;
+  <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" height="34" alt="Python" title="Python" /> &nbsp;
+  <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/linux/linux.png" height="34" alt="Linux" title="Linux" />
 </p>
 
 目前学习和掌握了一些计算机专业的基础知识：
@@ -60,21 +63,21 @@ GitHub 则主要用于保存自己的代码、课程项目以及一些学习实�
 </details>
 
 <a id="future"></a>
-<h2><img src="./assets/section-future-light.svg" width="100%" alt="03 · 未来规划 / THE NEXT THREE YEARS" /></h2>
 
-<p align="center">🌱 继续深造 &nbsp; · &nbsp; 📚 项目与科研 &nbsp; · &nbsp; ✨ 持续成长</p>
+## 🌱 未来规划
+
+
+> 🎓 继续深造 &nbsp; · &nbsp; 📚 项目与科研 &nbsp; · &nbsp; ✨ 持续成长
 
 未来三年，我希望在学习和实践中逐渐找到自己真正感兴趣、愿意深入探索的方向。目前我更倾向于继续攻读研究生，希望在本科剩余阶段多学习、多实践，积累一些项目和科研经验，为之后的研究生学习做好准备。未来也希望不断提升自己的编程能力、科研能力和解决实际问题的能力，一步一步找到适合自己的发展方向。
 
 <a id="contact"></a>
 
-## 📫 Contact Me
+## ✉️ 联系我
 
-| 🐙 GitHub | 🌐 Blog | 📧 Email |
-| :---: | :---: | :---: |
-| [github.com/Ikunmma](https://github.com/Ikunmma) | [hackun.top](https://hackun.top) | [2157342938@qq.com](mailto:2157342938@qq.com) |
+[🐙 GitHub](https://github.com/Ikunmma) &nbsp; · &nbsp; [🌐 Hackun's Blog](https://hackun.top) &nbsp; · &nbsp; [📧 2157342938@qq.com](mailto:2157342938@qq.com)
 
-<br />
+---
 
 <p align="center"><b>Keep learning, keep coding, keep exploring. 🚀</b></p>
 
