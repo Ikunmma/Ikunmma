@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Ziekun — Keep learning, keep coding, keep exploring">
+<defs><linearGradient id="g"><stop stop-color="#ff5f6d"/><stop offset=".5" stop-color="#ff9671"/><stop offset="1" stop-color="#ffc371"/></linearGradient></defs>
+<path d="M0 0H1200V210Q900 275 600 218T0 215Z" fill="url(#g)"/>
+<path d="M0 195Q300 240 600 206T1200 207V220Q900 258 600 225T0 230Z" fill="#fff" opacity=".25"/>
+<g fill="#fff" font-family="'Segoe UI',Arial,sans-serif" text-anchor="middle">
+<text x="600" y="113" font-size="80" font-weight="700" letter-spacing="2">Ziekun</text>
+<text x="600" y="159" font-size="20" letter-spacing="1">Keep learning, keep coding, keep exploring.</text>
+</g></svg>
