@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="自我介绍">
+<defs><linearGradient id="g"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="94" rx="16" fill="url(#g)" stroke="#334155"/>
+<rect x="1" y="23" width="4" height="50" rx="2" fill="#67e8f9"/>
+<text x="29" y="63" fill="#67e8f9" opacity=".45" font-family="'Segoe UI',Arial,sans-serif" font-size="46" font-weight="700">01</text>
+<path d="M102 25V71" stroke="#475569" stroke-opacity=".6"/>
+<text x="125" y="45" fill="#f1f5f9" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="700">自我介绍</text>
+<text x="126" y="71" fill="#67e8f9" font-family="'Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="3">ABOUT ME</text>
+<text x="1157" y="55" text-anchor="end" fill="#94a3b8" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="2">CURIOSITY STARTS HERE</text>
+</svg>
