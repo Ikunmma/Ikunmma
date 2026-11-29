@@ -6,7 +6,7 @@
 <h1 align="center">👋 Hello, here is Ziekun</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2500&amp;pause=1000&amp;color=2C9CDF&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=45&amp;lines=%E7%A6%8F%E5%B7%9E%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%A7%91%E5%A4%A7%E4%B8%89%E5%AD%A6%E7%94%9F%20%7C%20%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%AD;%E5%96%9C%E6%AC%A2%E7%BC%96%E7%A8%8B%E4%B8%8E%E6%8E%A2%E7%B4%A2%E6%96%B0%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%8A%80%E6%9C%AF;Ziekun%E7%A5%9D%E6%82%A8%E5%AD%A6%E4%B8%9A%E6%9C%89%E6%88%90!" width="680" alt="福州大学计科大三学生，喜欢编程与探索新的计算机技术。Ziekun祝您学业有成!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2500&amp;pause=1000&amp;color=2C9CDF&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=45&amp;lines=%E7%A6%8F%E5%B7%9E%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%A7%91%E5%A4%A7%E4%B8%89%E5%AD%A6%E7%94%9F%20%7C%20%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%AD;%E5%96%9C%E6%AC%A2%E7%BC%96%E7%A8%8B%E4%B8%8E%E6%8E%A2%E7%B4%A2%E6%96%B0%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%8A%80%E6%9C%AF;Ziekun%E7%A5%9D%E6%82%A8%E5%AD%A6%E4%B8%9A%E6%9C%89%E6%88%90!" width="680" alt="福州大学计科大三学生，喜欢编程与探索新的计算机技术。" />
 </p>
 
 <p align="center">
