@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="未来规划">
+<rect width="1200" height="70" rx="14" fill="#f6f0fa"/>
+<circle cx="35" cy="35" r="17" fill="#ffffff" opacity=".8"/>
+<text x="35" y="40" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" fill="#887196">03</text>
+<text x="70" y="44" fill="#887196" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="23" font-weight="600">未来规划</text>
+<text x="1158" y="41" text-anchor="end" fill="#887196" opacity=".7" font-family="'Segoe UI',sans-serif" font-size="11" letter-spacing="2">MY NEXT CHAPTER</text>
+</svg>

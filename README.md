@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Hi, I'm Ziekun. Ziekun祝您学业有成!" />
+  <img src="./assets/profile-header-light.svg" width="100%" alt="Hi, I'm Ziekun. Ziekun祝您学业有成!" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <a id="about"></a>
-<h2><img src="./assets/section-about.svg" width="100%" alt="01 · 自我介绍 / ABOUT ME" /></h2>
+<h2><img src="./assets/section-about-light.svg" width="100%" alt="01 · 自我介绍 / ABOUT ME" /></h2>
 
 泥嚎！我是福州大学计算机科学与技术专业的大三学生，对计算机技术有着浓厚的兴趣。平时喜欢学习和折腾一些新的技术，也会把学习过程中遇到的问题、知识总结以及实践经验记录下来。除了计算机之外，我还喜欢跑步、旅行，希望在学习之余去看看不同的地方，体验更多有趣的事情。
 我用 github + Stellar 搭建了自己的个人博客 **Hackun's Blog**，主要用来记录大学期间的学习笔记和技术实践：
@@ -31,7 +31,7 @@
 GitHub 则主要用于保存自己的代码、课程项目以及一些学习实践，希望能够持续记录自己的成长过程。
 
 <a id="skills"></a>
-<h2><img src="./assets/section-skills.svg" width="100%" alt="02 · 专业技能 / SKILLS &amp; PRACTICE" /></h2>
+<h2><img src="./assets/section-skills-light.svg" width="100%" alt="02 · 专业技能 / SKILLS &amp; PRACTICE" /></h2>
 
 <p align="center">
   <code>C</code> &nbsp; <code>C++</code> &nbsp; <code>Python</code> &nbsp; <code>Linux</code> &nbsp; <code>Web Security</code> &nbsp; <code>AI &amp; Deep Learning</code>
@@ -60,7 +60,7 @@ GitHub 则主要用于保存自己的代码、课程项目以及一些学习实�
 </details>
 
 <a id="future"></a>
-<h2><img src="./assets/section-future.svg" width="100%" alt="03 · 未来规划 / THE NEXT THREE YEARS" /></h2>
+<h2><img src="./assets/section-future-light.svg" width="100%" alt="03 · 未来规划 / THE NEXT THREE YEARS" /></h2>
 
 <p align="center">🌱 继续深造 &nbsp; · &nbsp; 📚 项目与科研 &nbsp; · &nbsp; ✨ 持续成长</p>
 
