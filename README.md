@@ -3,60 +3,57 @@
 </p>
 
 <p align="center">
-  <b>福州大学 · 计算机科学与技术 · 大三在读</b><br />
-  在代码里探索，在博客里记录，也在跑步和旅行中发现生活。
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=console.log(%22Hello%2C%20World!%22);Ziekun祝您学业有成!&amp;center=true&amp;size=27&amp;color=818CF8" alt="Hello, World! Ziekun祝您学业有成!" />
 </p>
 
-<p align="center">
-  <a href="https://hackun.top"><img src="https://img.shields.io/badge/Blog-Hackun's%20Blog-6366f1?style=flat-square" alt="Hackun's Blog" /></a>
-  <a href="mailto:2157342938@qq.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-0891b2?style=flat-square" alt="Email me" /></a>
-  <a href="https://github.com/Ikunmma?tab=repositories"><img src="https://img.shields.io/badge/GitHub-My%20Projects-334155?style=flat-square&amp;logo=github&amp;logoColor=white" alt="My GitHub repositories" /></a>
-</p>
+# 👋 Hi, I'm Ziekun
 
-## 👋 关于我
-
-泥嚎！我是 **Ziekun**，一个喜欢编程、折腾新技术，也喜欢记录学习过程的计科学生。
-
-- 🔐 接触过 **CTF 与 Web 安全**，有一年半的网络安全学习经历。
-- 🧠 正在学习 **人工智能与深度学习**，通过阅读代码和动手实践加深理解。
-- 📝 用 **GitHub Pages + Stellar** 搭建了 [Hackun's Blog](https://hackun.top)，记录学习笔记、踩坑过程与技术实践。
-- 🏃 代码之外，喜欢**跑步和旅行**，希望多看看不同的地方。
-
-## 🧭 学习地图
-
-| 方向 | 我的进度 |
-| :--- | :--- |
-| **C / C++** | 用于编程练习与课程实践，持续打磨基础 |
-| **Python** | 能阅读部分代码，在实践中逐步熟悉 |
-| **Linux · Web 安全** | 学习系统基础，接触过 XSS、SQL 注入等基础漏洞 |
-| **AI · 深度学习** | 正在探索，通过 Transformer 等学习项目理解模型 |
-
-## 🛠️ 项目与记录
-
-| 项目 | 内容 | 关键词 |
-| :--- | :--- | :--- |
-| [**🌐 Hackun's Blog**](https://hackun.top) | 我的学习笔记与技术实践记录 | GitHub Pages · Stellar |
-| [**🔎 拾光校园**](https://github.com/Ikunmma/102401310-102401312) | 校园失物招领前端项目，支持发布、搜索筛选与信息管理 | HTML · CSS · JavaScript |
-| [**🧠 Transformer 学习实践**](https://github.com/Ikunmma/pytorch-transformer) | 基于教程学习 Transformer 的 PyTorch 实现 | PyTorch · Attention |
-| [**🐧 Linux 学习记录**](https://github.com/Ikunmma/Linux-learning) | Linux 相关学习与练习仓库 | Linux · Practice |
-
-<p align="right">
-  <a href="https://github.com/Ikunmma?tab=repositories">查看全部仓库 →</a>
-</p>
-
-## 🌱 接下来
-
-希望继续攻读研究生。在本科剩余的时间里，多学一点、多做一点，积累项目与科研经验，找到自己愿意长期探索的方向。
-
-也希望几年后回头看，这里的代码和文字能够串起一路成长的足迹。
+🎓 福州大学计科大三学生  
+💻 喜欢编程与探索新的计算机技术  
+📝 通过个人博客记录自己的学习过程  
+🌱 目前正在不断学习和提升中......
 
 ---
 
-<p align="center">
-  <a href="https://hackun.top">个人博客</a> ·
-  <a href="mailto:2157342938@qq.com">联系我</a> ·
-  <a href="https://github.com/Ikunmma">GitHub</a>
-</p>
-<p align="center">
-  <sub>Keep learning, keep coding, keep exploring. 🚀</sub>
-</p>
+## 🙋 关于我
+
+泥嚎！我是福州大学计算机科学与技术专业的大三学生，对计算机技术有着浓厚的兴趣。平时喜欢学习和折腾一些新的技术，也会把学习过程中遇到的问题、知识总结以及实践经验记录下来。除了计算机之外，我还喜欢跑步、旅行，希望在学习之余去看看不同的地方，体验更多有趣的事情。
+我用 github + Stellar 搭建了自己的个人博客 **Hackun's Blog**，主要用来记录大学期间的学习笔记和技术实践：
+
+🌐 **Blog：** https://hackun.top
+
+GitHub 则主要用于保存自己的代码、课程项目以及一些学习实践，希望能够持续记录自己的成长过程。
+<div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ikunmma" /> </div>
+
+
+## 🛠️ 技能与实践
+
+### 💻 专业技能
+
+<div align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ikunmma&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" /> </div>
+
+目前学习和掌握了一些计算机专业的基础知识：
+
+- **编程语言：** C / C++（能用）、Python（会看）
+- **专业技术：** 网络安全（一些基础的漏洞 e.g. XSS、SQL注入等）、人工智能与深度学习（正在探索中...）
+
+大学期间通过课程实验、编程练习和个人学习积累了一些实践经验，也接触过 **CTF、Web 安全、Linux** 等内容。有一年半的网络安全学习经历和两个月的项目经历。
+
+最近也在学习 AI + 相关知识，希望以后能够进一步探索，并逐渐找到适合自己深入学习和研究的方向。
+
+
+## 🎯 未来三年
+
+未来三年，我希望在学习和实践中逐渐找到自己真正感兴趣、愿意深入探索的方向。目前我更倾向于继续攻读研究生，希望在本科剩余阶段多学习、多实践，积累一些项目和科研经验，为之后的研究生学习做好准备。未来也希望不断提升自己的编程能力、科研能力和解决实际问题的能力，一步一步找到适合自己的发展方向。
+
+## 📫 Contact Me
+
+- 🐙 **GitHub：** https://github.com/Ikunmma
+- 🌐 **Blog：** https://hackun.top
+- 📧 **Email：** 2157342938@qq.com
+
+**Keep learning, keep coding, keep exploring. 🚀**
+
+希望能够通过 GitHub 和 Blog 记录自己的学习过程，也期待几年之后回头看时，能够看到自己的成长!
+
+
