@@ -1,34 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Hi, I'm Ziekun</title>
-<desc id="desc">Computer science student. Keep learning, keep coding, keep exploring.</desc>
-<defs>
-  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset=".55" stop-color="#172554"/><stop offset="1" stop-color="#312e81"/></linearGradient>
-  <linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
-  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a5b4fc" stroke-opacity=".07"/></pattern>
-</defs>
-<rect width="1200" height="340" rx="24" fill="url(#bg)"/>
-<rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-<circle cx="1150" cy="30" r="200" fill="#818cf8" opacity=".08"/>
-<circle cx="1110" cy="50" r="145" fill="none" stroke="#a5b4fc" stroke-opacity=".13"/>
-<circle cx="40" cy="340" r="120" fill="#22d3ee" opacity=".04"/>
-<g font-family="'Segoe UI',Arial,sans-serif">
-<rect x="64" y="53" width="154" height="29" rx="14.5" fill="#67e8f9" fill-opacity=".1" stroke="#67e8f9" stroke-opacity=".25"/>
-<circle cx="81" cy="67.5" r="3" fill="#67e8f9"/>
-<text x="93" y="72" fill="#a5f3fc" font-size="11" letter-spacing="2">HELLO, WORLD</text>
-<text x="60" y="158" fill="#f8fafc" font-size="62" font-weight="700" letter-spacing="-2">Hi, I'm <tspan fill="url(#accent)">Ziekun.</tspan></text>
-<text x="64" y="202" fill="#cbd5e1" font-size="20">Computer science student · Curious by nature</text>
-<rect x="64" y="232" width="42" height="3" rx="1.5" fill="url(#accent)"/>
-<text x="64" y="278" fill="#94a3b8" font-size="15" letter-spacing=".5">Keep learning. Keep coding. Keep exploring.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="Hi, I'm Ziekun. Ziekun祝您学业有成!">
+<rect x="1" y="1" width="1198" height="222" rx="24" fill="#fffbf5" stroke="#eee9df"/>
+<ellipse cx="1011" cy="182" rx="130" ry="13" fill="#eeeeda"/>
+<g font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+<text x="62" y="53" font-size="13" letter-spacing="3" fill="#738b7d">WELCOME TO MY LITTLE CORNER</text>
+<text x="59" y="115" font-size="51" font-weight="700" fill="#4b5d53">Hi, I'm Ziekun<tspan fill="#d89197">.</tspan></text>
+<text x="63" y="155" font-size="18" fill="#817a70">Ziekun祝您学业有成!</text>
+<text x="63" y="189" font-size="14" fill="#8a9286">Keep learning, keep coding, keep exploring.</text>
 </g>
-<g transform="translate(760 77)">
-<rect width="365" height="192" rx="14" fill="#0b1120" fill-opacity=".7" stroke="#a5b4fc" stroke-opacity=".22"/>
-<path d="M0 41H365" stroke="#a5b4fc" stroke-opacity=".15"/>
-<circle cx="22" cy="21" r="4.5" fill="#fb7185"/><circle cx="39" cy="21" r="4.5" fill="#fbbf24"/><circle cx="56" cy="21" r="4.5" fill="#34d399"/>
-<text x="340" y="25" text-anchor="end" fill="#64748b" font-family="monospace" font-size="11">about.py</text>
-<g font-family="Consolas,monospace" font-size="15">
-<text x="24" y="78" fill="#c4b5fd">class <tspan fill="#67e8f9">Ziekun</tspan><tspan fill="#cbd5e1">:</tspan></text>
-<text x="42" y="108" fill="#cbd5e1">learning = <tspan fill="#a5f3fc">True</tspan></text>
-<text x="42" y="138" fill="#cbd5e1">building = <tspan fill="#a5f3fc">True</tspan></text>
-<text x="42" y="168" fill="#94a3b8"># one step at a time</text>
-</g></g>
+<g stroke="#7f9182" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M940 96L932 52L974 74Q1006 62 1039 74L1078 52L1070 100Q1090 130 1073 153Q1059 176 1004 177Q950 176 935 151Q921 125 940 96Z" fill="#fffef9"/>
+<path d="M944 76L943 62L960 76M1051 77L1066 62L1063 85" fill="#f1c5c4" stroke="none"/>
+<path d="M966 117Q973 109 980 117M1028 117Q1035 109 1042 117" fill="none"/>
+<path d="M998 127L1005 133L1012 127M1005 133Q997 143 992 135M1005 133Q1013 143 1018 135" fill="none" stroke-width="2.5"/>
+<path d="M951 133L936 129M950 141L933 143M1059 133L1074 129M1060 141L1077 143" fill="none" stroke-width="2"/>
+<ellipse cx="962" cy="132" rx="10" ry="5" fill="#f4cfcc" stroke="none"/><ellipse cx="1049" cy="132" rx="10" ry="5" fill="#f4cfcc" stroke="none"/>
+<path d="M1005 68V49M1005 53Q979 52 984 33Q1004 31 1005 53M1005 46Q1006 27 1024 29Q1027 44 1005 46" fill="#c9dfc6"/>
+</g>
+<g fill="#e3bc8d"><path d="M881 62L885 72L895 76L885 80L881 90L877 80L867 76L877 72Z"/><path d="M1121 120L1124 127L1131 130L1124 133L1121 140L1118 133L1111 130L1118 127Z"/></g>
+<circle cx="1121" cy="57" r="5" fill="#eac3c7"/><circle cx="892" cy="148" r="4" fill="#c5d8c3"/>
 </svg>
