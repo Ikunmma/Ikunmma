@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Ziekun — Keep learning, keep coding, keep exploring">
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eff7ff"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#172b4d"/><stop offset="1" stop-color="#338acc"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#b7cddd"/><stop offset="1" stop-color="#42bbdf"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#d9e5ed" stroke-width=".7"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="278" rx="14" fill="url(#bg)" stroke="#dfe8ef"/>
+<rect x="710" y="1" width="489" height="278" rx="14" fill="url(#grid)" opacity=".6"/>
+<path d="M36 35H59M36 35V58M1164 245H1141M1164 245V222" stroke="#6ba3c6" fill="none"/>
+<g font-family="'Segoe UI',Arial,sans-serif">
+<text x="65" y="55" font-size="12" letter-spacing="4" fill="#567084">ZIEKUN / PERSONAL SPACE</text>
+<text x="60" y="142" font-size="79" font-weight="700" letter-spacing="-3" fill="url(#ink)">Hello, World<tspan fill="#19a9cc">.</tspan></text>
+<text x="65" y="183" font-size="18" fill="#51677b">Keep learning, keep coding, keep exploring.</text>
+<path d="M65 216H106" stroke="#16a4ce" stroke-width="3"/>
+<text x="120" y="221" font-family="Consolas,monospace" font-size="11" letter-spacing="2" fill="#72899a">COMPUTER SCIENCE / CONTINUOUS LEARNING</text>
+</g>
+<g transform="translate(950 131)" fill="none" stroke-linejoin="round">
+<path d="M0 -93L100 -37V75L0 132L-100 75V-37Z" stroke="#c4d9e8"/>
+<path d="M0 -73L81 -27V65L0 112L-81 65V-27Z" stroke="#e0ebf2"/>
+<path d="M0 -54L62 -19L0 17L-62 -19Z" fill="#edf7ff" stroke="url(#line)" stroke-width="1.7"/>
+<path d="M-62 -19V51L0 87V17M62 -19V51L0 87" fill="#ffffff" fill-opacity=".6" stroke="url(#line)" stroke-width="1.7"/>
+<path d="M-62 51L0 17L62 51" stroke="#b7d9ec" stroke-dasharray="4 5"/>
+<path d="M0 -54V17M-100 -37L-62 -19M100 -37L62 -19M0 87V132" stroke="#7db8d9"/>
+<g fill="#fff" stroke="#5daacd" stroke-width="1.5"><circle cy="-93" r="4"/><circle cx="100" cy="-37" r="4"/><circle cx="-100" cy="-37" r="4"/><circle cy="132" r="4"/></g>
+<path d="M-15 25L-27 32L-15 39M15 25L27 32L15 39M5 23L-5 43" stroke="#238fb6" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+</svg>
