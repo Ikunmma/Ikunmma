@@ -22,16 +22,10 @@
   <a href="#user-content-contact">联系我</a>
 </p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%">🎓 福州大学计科大三学生</td>
-    <td width="50%">💻 喜欢编程与探索新的计算机技术</td>
-  </tr>
-  <tr>
-    <td>📝 通过个人博客记录自己的学习过程</td>
-    <td>🌱 目前正在不断学习和提升中......</td>
-  </tr>
-</table>
+<p align="center">
+  🎓 福州大学计科大三学生 &nbsp; · &nbsp; 💻 喜欢编程与探索新的计算机技术<br />
+  📝 通过个人博客记录自己的学习过程 &nbsp; · &nbsp; 🌱 目前正在不断学习和提升中......
+</p>
 
 <br />
 
