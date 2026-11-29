@@ -16,13 +16,13 @@
 </p>
 
 <p align="center">
-  <a href="#about">自我介绍</a> &nbsp; / &nbsp;
-  <a href="#skills">专业技能</a> &nbsp; / &nbsp;
-  <a href="#future">未来规划</a> &nbsp; / &nbsp;
-  <a href="#contact">联系我</a>
+  <a href="#user-content-about">自我介绍</a> &nbsp; / &nbsp;
+  <a href="#user-content-skills">专业技能</a> &nbsp; / &nbsp;
+  <a href="#user-content-future">未来规划</a> &nbsp; / &nbsp;
+  <a href="#user-content-contact">联系我</a>
 </p>
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
     <td width="50%">🎓 福州大学计科大三学生</td>
     <td width="50%">💻 喜欢编程与探索新的计算机技术</td>
